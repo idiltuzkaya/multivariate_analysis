@@ -1,0 +1,17 @@
+,response,coef,se,t,p
+intercept,aveOralM,7.6758,0.6401,11.9925,0.0
+T_RC1,aveOralM,0.2899,0.0424,6.8443,0.0
+T_LC1,aveOralM,0.1776,0.0424,4.1889,0.0
+T_FHCC1,aveOralM,0.0092,0.0186,0.4941,0.6213
+T_OR1,aveOralM,0.3849,0.0242,15.9348,0.0
+T_atm,aveOralM,-0.0583,0.0073,-7.9879,0.0
+Humidity,aveOralM,0.0001,0.0007,0.2124,0.8319
+Distance,aveOralM,-0.0213,0.1346,-0.1579,0.8745
+intercept,aveOralF,17.3183,0.5793,29.8971,0.0
+T_RC1,aveOralF,0.2049,0.0383,5.3437,0.0
+T_LC1,aveOralF,0.0199,0.0384,0.5196,0.6035
+T_FHCC1,aveOralF,0.0034,0.0169,0.1998,0.8417
+T_OR1,aveOralF,0.3524,0.0219,16.121,0.0
+T_atm,aveOralF,-0.0421,0.0066,-6.3792,0.0
+Humidity,aveOralF,-0.0003,0.0006,-0.4982,0.6185
+Distance,aveOralF,-0.0992,0.1218,-0.8142,0.4157

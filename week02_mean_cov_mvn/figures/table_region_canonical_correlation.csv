@@ -1,0 +1,7 @@
+,Right eye corner,Left eye corner,Both eye corners,Forehead,Whole face / mouth,Oral (target)
+Right eye corner,,0.929,0.976,0.795,0.906,0.777
+Left eye corner,0.929,,0.964,0.784,0.888,0.755
+Both eye corners,0.976,0.964,,0.77,0.929,0.785
+Forehead,0.795,0.784,0.77,,0.768,0.677
+Whole face / mouth,0.906,0.888,0.929,0.768,,0.85
+Oral (target),0.777,0.755,0.785,0.677,0.85,

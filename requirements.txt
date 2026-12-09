@@ -1,0 +1,8 @@
+ucimlrepo
+numpy
+pandas
+scipy
+matplotlib
+statsmodels
+ipykernel
+jupyter

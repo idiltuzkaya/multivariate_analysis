@@ -1,0 +1,27 @@
+region,variable,r_with_oral,mean_r_within,best_in_region,in_KEY_TEMP_VARS
+Right eye corner,Max1R13_1,0.742,0.953,False,False
+Right eye corner,aveAllR13_1,0.621,0.835,False,False
+Right eye corner,T_RC1,0.769,0.951,False,True
+Right eye corner,T_RC_Dry1,0.749,0.951,False,False
+Right eye corner,T_RC_Wet1,0.76,0.924,False,False
+Right eye corner,T_RC_Max1,0.769,0.95,True,False
+Right eye corner,RCC1,0.714,0.928,False,False
+Left eye corner,Max1L13_1,0.736,0.958,False,False
+Left eye corner,aveAllL13_1,0.645,0.874,False,False
+Left eye corner,T_LC1,0.75,0.959,False,True
+Left eye corner,T_LC_Dry1,0.744,0.957,False,False
+Left eye corner,T_LC_Wet1,0.72,0.932,False,False
+Left eye corner,T_LC_Max1,0.751,0.959,True,False
+Left eye corner,LCC1,0.697,0.927,False,False
+Both eye corners,canthiMax1,0.784,1.0,True,False
+Both eye corners,canthi4Max1,0.784,1.0,False,False
+Forehead,T_FHCC1,0.513,0.903,False,True
+Forehead,T_FHRC1,0.514,0.876,False,False
+Forehead,T_FHLC1,0.464,0.862,False,False
+Forehead,T_FHBC1,0.552,0.891,False,False
+Forehead,T_FHTC1,0.455,0.816,False,False
+Forehead,T_FH_Max1,0.642,0.836,True,False
+Forehead,T_FHC_Max1,0.595,0.904,False,False
+Whole face / mouth,T_Max1,0.85,0.898,True,False
+Whole face / mouth,T_OR1,0.767,0.949,False,True
+Whole face / mouth,T_OR_Max1,0.767,0.949,False,False
